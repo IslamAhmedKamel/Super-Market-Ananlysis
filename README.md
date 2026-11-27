@@ -5,6 +5,8 @@
 This project focuses on analyzing supermarket sales data using **Microsoft Power BI** to transform raw data into meaningful insights and interactive visualizations.
 
 The dashboard provides an overview of sales performance, customer behavior, product performance, store performance, and product returns, helping users understand business trends and make data-driven decisions.
+## 📸 Project Image
+<img width="752" height="423" alt="Picture1" src="https://github.com/user-attachments/assets/fc0aaefe-2e14-45bc-a392-92c2f58ba878" />
 
 ## 🎯 Project Objectives
 
